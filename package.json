@@ -1,0 +1,20 @@
+{
+  "name": "web-86",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo \"Build\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qoriib/WEB-86.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/qoriib/WEB-86/issues"
+  },
+  "homepage": "https://github.com/qoriib/WEB-86#readme",
+  "description": ""
+}
