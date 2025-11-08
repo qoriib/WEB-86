@@ -1,0 +1,23 @@
+{
+  "displayName": "HERA",
+  "description": "Aktivitas harian keluarga nelayan Hera (Ayah, Ayah Kedua, dan Ibu).",
+  "rings": [
+    { "key": "ibu", "color": "#b3d9ff", "label": "Ibu" },
+    { "key": "ayahKedua", "color": "#fff5cc", "label": "Ayah Kedua" },
+    { "key": "ayahMelaut", "color": "#ffcccc", "label": "Ayah (Melaut)" }
+  ],
+  "schedule": [
+    { "time": "00.00-02.00", "ayahMelaut": "Melaut", "ayahKedua": "Tidur", "ibu": "Tidur" },
+    { "time": "02.00-04.00", "ayahMelaut": "Melaut", "ayahKedua": "Tidur", "ibu": "Tidur" },
+    { "time": "04.00-06.00", "ayahMelaut": "Melaut", "ayahKedua": "Bangun", "ibu": "Bangun" },
+    { "time": "06.00-08.00", "ayahMelaut": "Pulang melaut", "ayahKedua": "Melaut", "ibu": "Mengurus rumah" },
+    { "time": "08.00-10.00", "ayahMelaut": "Menjual ikan", "ayahKedua": "Melaut", "ibu": "Mengurus rumah" },
+    { "time": "10.00-12.00", "ayahMelaut": "Istirahat", "ayahKedua": "Melaut", "ibu": "Masak" },
+    { "time": "12.00-14.00", "ayahMelaut": "Istirahat", "ayahKedua": "Melaut", "ibu": "Menonton televisi" },
+    { "time": "14.00-16.00", "ayahMelaut": "Istirahat", "ayahKedua": "Melaut", "ibu": "Duduk santai" },
+    { "time": "16.00-18.00", "ayahMelaut": "Melaut", "ayahKedua": "Pulang melaut", "ibu": "Duduk santai" },
+    { "time": "18.00-20.00", "ayahMelaut": "Melaut", "ayahKedua": "Menjual ikan", "ibu": "Masak" },
+    { "time": "20.00-22.00", "ayahMelaut": "Melaut", "ayahKedua": "Istirahat", "ibu": "Menonton televisi" },
+    { "time": "22.00-24.00", "ayahMelaut": "Melaut", "ayahKedua": "Tidur", "ibu": "Tidur" }
+  ]
+}

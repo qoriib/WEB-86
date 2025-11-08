@@ -1,0 +1,23 @@
+{
+  "displayName": "RIZKI",
+  "description": "Visualisasi lingkaran berlapis untuk jadwal keluarga Rizki selama 24 jam.",
+  "rings": [
+    { "key": "anak", "color": "#b3d9ff", "label": "Anak" },
+    { "key": "suami", "color": "#ffcccc", "label": "Suami" },
+    { "key": "istri", "color": "#fff5cc", "label": "Istri" }
+  ],
+  "schedule": [
+    { "time": "00.00-02.00", "suami": "Tidur", "istri": "Tidur", "anak": "Tidur" },
+    { "time": "02.00-04.00", "suami": "Tidur", "istri": "Tidur", "anak": "Tidur" },
+    { "time": "04.00-06.00", "suami": "Bangun, shalat", "istri": "Bangun, shalat", "anak": "Bangun, shalat" },
+    { "time": "06.00-08.00", "suami": "Bersantai", "istri": "Masak, mencuci", "anak": "Bersiap sekolah" },
+    { "time": "08.00-10.00", "suami": "Menyiram tanaman", "istri": "Menyiram tanaman", "anak": "Belajar" },
+    { "time": "10.00-12.00", "suami": "Berangkat bekerja", "istri": "Bersantai, masak", "anak": "Belajar" },
+    { "time": "12.00-14.00", "suami": "Bekerja", "istri": "Shalat", "anak": "Belajar" },
+    { "time": "14.00-16.00", "suami": "Bekerja", "istri": "Istirahat, shalat", "anak": "Belajar" },
+    { "time": "16.00-18.00", "suami": "Pulang kerja", "istri": "Menyiram tanaman", "anak": "Pulang sekolah" },
+    { "time": "18.00-20.00", "suami": "Bersih-bersih", "istri": "Masak", "anak": "Istirahat, makan" },
+    { "time": "20.00-22.00", "suami": "Makan, bersantai", "istri": "Bersantai", "anak": "Bersantai, belajar" },
+    { "time": "22.00-24.00", "suami": "Tidur", "istri": "Tidur", "anak": "Tidur" }
+  ]
+}

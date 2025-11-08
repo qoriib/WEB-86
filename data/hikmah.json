@@ -1,0 +1,23 @@
+{
+  "displayName": "HIKMAH",
+  "description": "Aktivitas harian keluarga Hikmah (Ayah, Ibu, dan Anak).",
+  "rings": [
+    { "key": "anak", "color": "#b3d9ff", "label": "Anak" },
+    { "key": "ayah", "color": "#ffcccc", "label": "Ayah" },
+    { "key": "ibu", "color": "#fff5cc", "label": "Ibu" }
+  ],
+  "schedule": [
+    { "time": "00.00-02.00", "ayah": "Melaut", "ibu": "Tidur", "anak": "Tidur" },
+    { "time": "02.00-04.00", "ayah": "Melaut", "ibu": "Membuat cendol", "anak": "Tidur" },
+    { "time": "04.00-06.00", "ayah": "Pulang melaut", "ibu": "Membuat cendol", "anak": "Tidur" },
+    { "time": "06.00-08.00", "ayah": "Bongkar muatan", "ibu": "Memasak", "anak": "Bangun" },
+    { "time": "08.00-10.00", "ayah": "Istirahat", "ibu": "Menjaga warung", "anak": "Mengurus rumah" },
+    { "time": "10.00-12.00", "ayah": "Tidur", "ibu": "Menjaga warung", "anak": "Mengurus rumah" },
+    { "time": "12.00-14.00", "ayah": "Tidur", "ibu": "Menjaga warung", "anak": "Mengisi stok" },
+    { "time": "14.00-16.00", "ayah": "Istirahat", "ibu": "Menjaga warung", "anak": "Menyusun barang" },
+    { "time": "16.00-18.00", "ayah": "Pergi melaut", "ibu": "Menjaga warung", "anak": "Memasak" },
+    { "time": "18.00-20.00", "ayah": "Melaut", "ibu": "Menjaga warung", "anak": "Menonton TV" },
+    { "time": "20.00-22.00", "ayah": "Melaut", "ibu": "Tidur", "anak": "Tidur" },
+    { "time": "22.00-24.00", "ayah": "Melaut", "ibu": "Tidur", "anak": "Tidur" }
+  ]
+}

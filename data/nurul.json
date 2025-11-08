@@ -1,0 +1,23 @@
+{
+  "displayName": "NURUL QALBIAH",
+  "description": "Aktivitas harian keluarga Nurul Qalbiah (Ayah, Ibu, dan Anak).",
+  "rings": [
+    { "key": "anak", "color": "#b3d9ff", "label": "Anak" },
+    { "key": "ayah", "color": "#ffcccc", "label": "Ayah" },
+    { "key": "ibu", "color": "#fff5cc", "label": "Ibu" }
+  ],
+  "schedule": [
+    { "time": "00.00-02.00", "ayah": "Melaut", "ibu": "Tidur", "anak": "Bekerja" },
+    { "time": "02.00-04.00", "ayah": "Melaut", "ibu": "Tidur", "anak": "Bekerja" },
+    { "time": "04.00-06.00", "ayah": "Melaut", "ibu": "Tidur", "anak": "Bekerja" },
+    { "time": "06.00-08.00", "ayah": "Pulang melaut", "ibu": "Bangun", "anak": "Bekerja" },
+    { "time": "08.00-10.00", "ayah": "Menjual ikan", "ibu": "Mengurus rumah", "anak": "Bekerja" },
+    { "time": "10.00-12.00", "ayah": "Tidur", "ibu": "Mengurus rumah", "anak": "Pulang kerja" },
+    { "time": "12.00-14.00", "ayah": "Memperbaiki jaring", "ibu": "Duduk santai", "anak": "Makan" },
+    { "time": "14.00-16.00", "ayah": "Turun melaut", "ibu": "Menonton televisi", "anak": "Istirahat" },
+    { "time": "16.00-18.00", "ayah": "Melaut", "ibu": "Masak", "anak": "Istirahat" },
+    { "time": "18.00-20.00", "ayah": "Melaut", "ibu": "Menonton televisi", "anak": "Makan" },
+    { "time": "20.00-22.00", "ayah": "Melaut", "ibu": "Tidur", "anak": "Tidur" },
+    { "time": "22.00-24.00", "ayah": "Melaut", "ibu": "Tidur", "anak": "Berangkat kerja" }
+  ]
+}

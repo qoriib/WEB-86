@@ -1,0 +1,23 @@
+{
+  "displayName": "KHALIFAH",
+  "description": "Aktivitas harian keluarga Khalifah (Suami, Istri, dan kru kapal tambahan).",
+  "rings": [
+    { "key": "crew", "color": "#b3d9ff", "label": "Kru Kapal" },
+    { "key": "suami", "color": "#ffcccc", "label": "Suami" },
+    { "key": "istri", "color": "#fff5cc", "label": "Istri" }
+  ],
+  "schedule": [
+    { "time": "00.00-02.00", "suami": "Pulang, tidur", "istri": "Tidur", "crew": "Pulang" },
+    { "time": "02.00-04.00", "suami": "Tidur", "istri": "Tidur", "crew": "Tidur" },
+    { "time": "04.00-06.00", "suami": "Bangun, shalat", "istri": "Bangun, shalat", "crew": "Tidur" },
+    { "time": "06.00-08.00", "suami": "Belah ikan", "istri": "Masak, mencuci", "crew": "Bangun" },
+    { "time": "08.00-10.00", "suami": "Istirahat", "istri": "Jemur ikan", "crew": "Jemur ikan" },
+    { "time": "10.00-12.00", "suami": "Istirahat", "istri": "Jaga warung", "crew": "Istirahat" },
+    { "time": "12.00-14.00", "suami": "Shalat, jaga ikan", "istri": "Tidur, shalat", "crew": "Istirahat" },
+    { "time": "14.00-16.00", "suami": "Turun melaut", "istri": "Masak", "crew": "Turun melaut" },
+    { "time": "16.00-18.00", "suami": "Turun melaut", "istri": "Jaga warung", "crew": "Turun melaut" },
+    { "time": "18.00-20.00", "suami": "Turun melaut", "istri": "Shalat, jaga warung", "crew": "Turun melaut" },
+    { "time": "20.00-22.00", "suami": "Turun melaut", "istri": "Jaga warung", "crew": "Turun melaut" },
+    { "time": "22.00-24.00", "suami": "Turun melaut", "istri": "Tidur", "crew": "Turun melaut" }
+  ]
+}

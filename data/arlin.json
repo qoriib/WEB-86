@@ -1,0 +1,23 @@
+{
+  "displayName": "ARLIN",
+  "description": "Rutinitas keluarga Arlin (Ayah, Ibu, dan Anak / Remaja).",
+  "rings": [
+    { "key": "anak", "color": "#b3d9ff", "label": "Anak" },
+    { "key": "ayah", "color": "#ffcccc", "label": "Ayah" },
+    { "key": "ibu", "color": "#fff5cc", "label": "Ibu" }
+  ],
+  "schedule": [
+    { "time": "00.00-02.00", "ayah": "Tidur / istirahat", "ibu": "Tidur / istirahat", "anak": "Tidur / istirahat" },
+    { "time": "02.00-04.00", "ayah": "Tidur / istirahat", "ibu": "Tidur / istirahat", "anak": "Tidur / istirahat" },
+    { "time": "04.00-06.00", "ayah": "Sholat, sarapan", "ibu": "Sholat", "anak": "Sholat" },
+    { "time": "06.00-08.00", "ayah": "Melaut", "ibu": "Memasak, sarapan", "anak": "Sarapan, ngopi" },
+    { "time": "08.00-10.00", "ayah": "Melaut", "ibu": "Membersihkan rumah", "anak": "Kerja jaring" },
+    { "time": "10.00-12.00", "ayah": "Melaut, menjual ikan", "ibu": "Santai, ngobrol", "anak": "Istirahat, ngobrol" },
+    { "time": "12.00-14.00", "ayah": "Istirahat", "ibu": "Istirahat", "anak": "Istirahat" },
+    { "time": "14.00-16.00", "ayah": "Melaut", "ibu": "Nonton TV", "anak": "Nonton TV" },
+    { "time": "16.00-18.00", "ayah": "Makan, istirahat, sholat", "ibu": "Memasak, makan, sholat", "anak": "Melaut" },
+    { "time": "18.00-20.00", "ayah": "Ngobrol / nonton TV", "ibu": "Ngobrol / nonton TV", "anak": "Melaut" },
+    { "time": "20.00-22.00", "ayah": "Tidur / istirahat", "ibu": "Tidur / istirahat", "anak": "Melaut" },
+    { "time": "22.00-24.00", "ayah": "Tidur / istirahat", "ibu": "Tidur / istirahat", "anak": "Melaut" }
+  ]
+}

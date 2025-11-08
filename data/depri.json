@@ -1,0 +1,23 @@
+{
+  "displayName": "DEPRI",
+  "description": "Aktivitas harian keluarga Depri (Ayah, Ibu, dan Anak / Remaja).",
+  "rings": [
+    { "key": "anak", "color": "#b3d9ff", "label": "Anak" },
+    { "key": "ayah", "color": "#ffcccc", "label": "Ayah" },
+    { "key": "ibu", "color": "#fff5cc", "label": "Ibu" }
+  ],
+  "schedule": [
+    { "time": "00.00-02.00", "ayah": "Istirahat", "ibu": "Istirahat", "anak": "Istirahat" },
+    { "time": "02.00-04.00", "ayah": "Istirahat", "ibu": "Istirahat", "anak": "Istirahat" },
+    { "time": "04.00-06.00", "ayah": "Sholat", "ibu": "Sholat", "anak": "Sholat" },
+    { "time": "06.00-08.00", "ayah": "Persiapan melaut", "ibu": "Memasak untuk sarapan", "anak": "Membantu ibu" },
+    { "time": "08.00-10.00", "ayah": "Melaut", "ibu": "Membersihkan rumah", "anak": "Membantu ibu" },
+    { "time": "10.00-12.00", "ayah": "Melaut, menjual ikan", "ibu": "Membantu penjualan ikan", "anak": "Menjaga adik" },
+    { "time": "12.00-14.00", "ayah": "Istirahat", "ibu": "Istirahat", "anak": "Istirahat" },
+    { "time": "14.00-16.00", "ayah": "Mempersiapkan jaring", "ibu": "Bersih-bersih rumah", "anak": "Nonton TV / menjaga adik" },
+    { "time": "16.00-18.00", "ayah": "Makan, istirahat, sholat", "ibu": "Memasak, makan, sholat", "anak": "Memasak, makan, sholat" },
+    { "time": "18.00-20.00", "ayah": "Ngobrol / nonton TV", "ibu": "Ngobrol / nonton TV", "anak": "Ngobrol / nonton TV" },
+    { "time": "20.00-22.00", "ayah": "Tidur / istirahat", "ibu": "Tidur / istirahat", "anak": "Tidur / istirahat" },
+    { "time": "22.00-24.00", "ayah": "Tidur / istirahat", "ibu": "Tidur / istirahat", "anak": "Tidur / istirahat" }
+  ]
+}

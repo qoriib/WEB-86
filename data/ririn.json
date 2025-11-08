@@ -1,0 +1,23 @@
+{
+  "displayName": "RIRIN",
+  "description": "Aktivitas harian keluarga Ririn (Ayah, Ibu, dan Anak).",
+  "rings": [
+    { "key": "anak", "color": "#b3d9ff", "label": "Anak" },
+    { "key": "ayah", "color": "#ffcccc", "label": "Ayah" },
+    { "key": "ibu", "color": "#fff5cc", "label": "Ibu" }
+  ],
+  "schedule": [
+    { "time": "00.00-02.00", "ayah": "Melaut", "ibu": "Tidur", "anak": "Tidur" },
+    { "time": "02.00-04.00", "ayah": "Melaut", "ibu": "Tidur", "anak": "Tidur" },
+    { "time": "04.00-06.00", "ayah": "Pulang melaut", "ibu": "Sholat, menyiapkan sarapan", "anak": "Sholat, persiapan sekolah" },
+    { "time": "06.00-08.00", "ayah": "Bongkar muatan", "ibu": "Memasak, membersihkan rumah", "anak": "Sarapan, berangkat sekolah" },
+    { "time": "08.00-10.00", "ayah": "Istirahat", "ibu": "Santai, istirahat", "anak": "Kuliah" },
+    { "time": "10.00-12.00", "ayah": "Tidur", "ibu": "Santai, istirahat", "anak": "Kuliah" },
+    { "time": "12.00-14.00", "ayah": "Tidur", "ibu": "Makan siang, sholat", "anak": "Makan siang, sholat" },
+    { "time": "14.00-16.00", "ayah": "Istirahat", "ibu": "Istirahat", "anak": "Sekolah" },
+    { "time": "16.00-18.00", "ayah": "Pergi melaut", "ibu": "Sholat, siapkan kebutuhan melaut", "anak": "Istirahat, sholat" },
+    { "time": "18.00-20.00", "ayah": "Melaut", "ibu": "Sholat Magrib, Isya, makan malam", "anak": "Sholat Magrib, Isya, makan malam" },
+    { "time": "20.00-22.00", "ayah": "Melaut", "ibu": "Istirahat, nonton TV", "anak": "Istirahat, nonton TV" },
+    { "time": "22.00-24.00", "ayah": "Melaut", "ibu": "Tidur / istirahat", "anak": "Tidur / istirahat" }
+  ]
+}

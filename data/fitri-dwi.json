@@ -1,0 +1,23 @@
+{
+  "displayName": "FITRI DWI",
+  "description": "Rutinitas keluarga Fitri Dwi (Bapak, Ibu, dan Anak).",
+  "rings": [
+    { "key": "anak", "color": "#b3d9ff", "label": "Anak" },
+    { "key": "bapak", "color": "#ffcccc", "label": "Bapak" },
+    { "key": "ibu", "color": "#fff5cc", "label": "Ibu" }
+  ],
+  "schedule": [
+    { "time": "00.00-02.00", "bapak": "Tidur / istirahat", "ibu": "Tidur / istirahat", "anak": "Tidur / istirahat" },
+    { "time": "02.00-04.00", "bapak": "Tidur / istirahat", "ibu": "Tidur / istirahat", "anak": "Tidur / istirahat" },
+    { "time": "04.00-06.00", "bapak": "Sholat dan sarapan", "ibu": "Sholat", "anak": "Sholat" },
+    { "time": "06.00-08.00", "bapak": "Melaut", "ibu": "Memasak, siapkan perlengkapan sekolah", "anak": "Sarapan dan siap ke sekolah" },
+    { "time": "08.00-10.00", "bapak": "Melaut", "ibu": "Membersihkan rumah dan mencuci", "anak": "Aktivitas di sekolah" },
+    { "time": "10.00-12.00", "bapak": "Menjual ikan ke pelelangan", "ibu": "Santai ngobrol dengan tetangga", "anak": "Pulang sekolah, istirahat" },
+    { "time": "12.00-14.00", "bapak": "Istirahat, sholat, makan siang", "ibu": "Istirahat, sholat, makan siang", "anak": "Makan siang, siap mengaji" },
+    { "time": "14.00-16.00", "bapak": "Lanjut melaut", "ibu": "Nonton TV", "anak": "Bermain dengan teman" },
+    { "time": "16.00-18.00", "bapak": "Istirahat dan sholat", "ibu": "Memasak, makan, sholat", "anak": "Istirahat, bersih-bersih, makan malam" },
+    { "time": "18.00-20.00", "bapak": "Memperbaiki alat tangkap", "ibu": "Nonton TV sambil ngobrol", "anak": "Mengerjakan tugas sekolah" },
+    { "time": "20.00-22.00", "bapak": "Makan malam, ngopi, santai keluarga", "ibu": "Menyiapkan makanan untuk suami", "anak": "Istirahat" },
+    { "time": "22.00-24.00", "bapak": "Istirahat", "ibu": "Istirahat", "anak": "Istirahat" }
+  ]
+}

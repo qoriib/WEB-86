@@ -1,0 +1,23 @@
+{
+  "displayName": "FITRI KAYANA KAMIL",
+  "description": "Rutinitas harian keluarga Fitri Kayana Kamil (Bapak Dg Rupa, Ibu Jinni Dg Pati, dan Latifa).",
+  "rings": [
+    { "key": "anakLatifa", "color": "#b3d9ff", "label": "Latifa" },
+    { "key": "bapakRupa", "color": "#ffcccc", "label": "Bapak Dg Rupa" },
+    { "key": "ibuJinni", "color": "#fff5cc", "label": "Ibu Jinni Dg Pati" }
+  ],
+  "schedule": [
+    { "time": "00.00-02.00", "bapakRupa": "Tidur / Istirahat", "ibuJinni": "Tidur / Istirahat", "anakLatifa": "Tidur / Istirahat" },
+    { "time": "02.00-04.00", "bapakRupa": "Tidur / Istirahat", "ibuJinni": "Tidur / Istirahat", "anakLatifa": "Tidur / Istirahat" },
+    { "time": "04.00-06.00", "bapakRupa": "Sholat", "ibuJinni": "Sholat", "anakLatifa": "Sholat" },
+    { "time": "06.00-08.00", "bapakRupa": "Santai, ngopi, sarapan", "ibuJinni": "Masak, sarapan, mencuci", "anakLatifa": "Mandi, sekolah" },
+    { "time": "08.00-10.00", "bapakRupa": "Kerja", "ibuJinni": "Beres-beres rumah", "anakLatifa": "Belajar, istirahat" },
+    { "time": "10.00-12.00", "bapakRupa": "Kerja", "ibuJinni": "Jemput anak sekolah, makan siang", "anakLatifa": "Belajar, pulang sekolah" },
+    { "time": "12.00-14.00", "bapakRupa": "Makan, sholat, istirahat", "ibuJinni": "Masak, makan, sholat, istirahat", "anakLatifa": "Sholat, istirahat" },
+    { "time": "14.00-16.00", "bapakRupa": "Kerja", "ibuJinni": "Jaga warung", "anakLatifa": "Tidur, sholat" },
+    { "time": "16.00-18.00", "bapakRupa": "Pulang kerja, istirahat", "ibuJinni": "Jaga warung", "anakLatifa": "Bermain" },
+    { "time": "18.00-20.00", "bapakRupa": "Sholat", "ibuJinni": "Sholat", "anakLatifa": "Mandi, sholat, ngaji" },
+    { "time": "20.00-22.00", "bapakRupa": "Makan, nonton, istirahat", "ibuJinni": "Makan, nonton, istirahat", "anakLatifa": "Nonton, makan" },
+    { "time": "22.00-24.00", "bapakRupa": "Tidur / Istirahat", "ibuJinni": "Tidur / Istirahat", "anakLatifa": "Tidur / Istirahat" }
+  ]
+}

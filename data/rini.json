@@ -1,0 +1,23 @@
+{
+  "displayName": "RINI",
+  "description": "Aktivitas harian keluarga Rini (Suami dan dua Istri).",
+  "rings": [
+    { "key": "istri2", "color": "#b3d9ff", "label": "Istri 2" },
+    { "key": "suami", "color": "#ffcccc", "label": "Suami" },
+    { "key": "istri1", "color": "#fff5cc", "label": "Istri 1" }
+  ],
+  "schedule": [
+    { "time": "00.00-02.00", "suami": "Persiapan melaut", "istri1": "Bantu suami", "istri2": "Istirahat" },
+    { "time": "02.00-04.00", "suami": "Melaut", "istri1": "Tidur", "istri2": "Istirahat" },
+    { "time": "04.00-06.00", "suami": "Melaut", "istri1": "Bangun, shalat", "istri2": "Sholat dan memasak" },
+    { "time": "06.00-08.00", "suami": "Melaut", "istri1": "Memasak", "istri2": "Buka warung" },
+    { "time": "08.00-10.00", "suami": "Pulang melaut", "istri1": "Bersihkan rumah", "istri2": "Bersih" },
+    { "time": "10.00-12.00", "suami": "Jual hasil tangkapan", "istri1": "Tunggu suami", "istri2": "Jaga warung" },
+    { "time": "12.00-14.00", "suami": "Bersih-bersih dan sholat", "istri1": "Sholat dan istirahat", "istri2": "Sholat" },
+    { "time": "14.00-16.00", "suami": "Istirahat", "istri1": "Jaga cucu", "istri2": "Jaga warung" },
+    { "time": "16.00-18.00", "suami": "Sholat", "istri1": "Sholat", "istri2": "Sholat" },
+    { "time": "18.00-20.00", "suami": "Bersih-bersih", "istri1": "Masak", "istri2": "Jaga warung" },
+    { "time": "20.00-22.00", "suami": "Kumpul keluarga", "istri1": "Kumpul keluarga", "istri2": "Tutup warung" },
+    { "time": "22.00-24.00", "suami": "Tidur", "istri1": "Tidur", "istri2": "Tidur" }
+  ]
+}

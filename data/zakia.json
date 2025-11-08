@@ -1,0 +1,23 @@
+{
+  "displayName": "ZAKIA AZZAHRAH",
+  "description": "Rutinitas keluarga Zakia Azzahrah (Ayah, Ibu, dan Anak / Remaja).",
+  "rings": [
+    { "key": "anak", "color": "#b3d9ff", "label": "Anak / Remaja" },
+    { "key": "ayah", "color": "#ffcccc", "label": "Ayah" },
+    { "key": "ibu", "color": "#fff5cc", "label": "Ibu" }
+  ],
+  "schedule": [
+    { "time": "00.00-02.00", "ayah": "Melaut", "ibu": "Tidur / istirahat", "anak": "Tidur / istirahat" },
+    { "time": "02.00-04.00", "ayah": "Melaut", "ibu": "Tidur / istirahat", "anak": "Tidur / istirahat" },
+    { "time": "04.00-06.00", "ayah": "Pulang melaut, sholat", "ibu": "Sholat, menyiapkan sarapan", "anak": "Sholat, persiapan kuliah" },
+    { "time": "06.00-08.00", "ayah": "Menjual hasil tangkapan", "ibu": "Memasak, sarapan, membersihkan rumah", "anak": "Sarapan, berangkat kuliah" },
+    { "time": "08.00-10.00", "ayah": "Istirahat di rumah", "ibu": "Menjemur ikan, mengolah hasil laut", "anak": "Kuliah" },
+    { "time": "10.00-12.00", "ayah": "Istirahat", "ibu": "Santai ngobrol dengan tetangga", "anak": "Kuliah" },
+    { "time": "12.00-14.00", "ayah": "Sholat, istirahat", "ibu": "Sholat, makan siang", "anak": "Sholat, makan siang" },
+    { "time": "14.00-16.00", "ayah": "Memperbaiki alat tangkap", "ibu": "Istirahat", "anak": "Kuliah" },
+    { "time": "16.00-18.00", "ayah": "Bersiap melaut kembali", "ibu": "Sholat, siapkan kebutuhan melaut", "anak": "Pulang kuliah" },
+    { "time": "18.00-20.00", "ayah": "Melaut", "ibu": "Sholat Magrib, Isya", "anak": "Sholat, istirahat" },
+    { "time": "20.00-22.00", "ayah": "Melaut", "ibu": "Istirahat, nonton TV", "anak": "Mengerjakan tugas kuliah" },
+    { "time": "22.00-24.00", "ayah": "Melaut", "ibu": "Tidur / istirahat", "anak": "Tidur / istirahat" }
+  ]
+}

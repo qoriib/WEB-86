@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aktivitas Harian Responden</title>
+  <style>
+    :root {
+      color-scheme: light;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Poppins", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at top, #f5f7fb, #e6ebf5);
+      color: #1f2233;
+      padding: 24px;
+    }
+
+    .page {
+      width: min(1200px, 100%);
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+    }
+
+    p.subtitle {
+      margin: 0;
+      color: #5c637d;
+      font-size: 1rem;
+    }
+
+    .chart-grid {
+      display: grid;
+      gap: 40px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 30px 80px rgba(15, 23, 42, 0.15);
+    }
+
+    .chart-card h2 {
+      margin: 0 0 6px;
+      font-size: 1.4rem;
+    }
+
+    .chart-card p.description {
+      margin: 0 0 18px;
+      color: #5c637d;
+      font-size: 0.95rem;
+    }
+
+    canvas {
+      width: min(95vw, 880px);
+      height: min(95vw, 880px);
+      display: block;
+      margin: 0 auto 20px;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+
+    button {
+      border: none;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #4e8ef4, #6cc1ff);
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 12px 28px;
+      cursor: pointer;
+      box-shadow: 0 15px 35px rgba(57, 108, 240, 0.35);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    button:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 40px rgba(57, 108, 240, 0.45);
+    }
+
+    .legend {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 0.95rem;
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #333854;
+    }
+
+    .legend-swatch {
+      width: 18px;
+      height: 18px;
+      border-radius: 4px;
+      box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.15);
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Aktivitas Harian Responden</h1>
+      <p class="subtitle">Visualisasi lingkaran berlapis untuk jadwal keluarga selama 24 jam.</p>
+    </header>
+    <div id="chartsContainer" class="chart-grid" aria-live="polite"></div>
+  </div>
+
+  <script>
+    const datasetSources = [
+      { src: "data/rizki.json" },
+      { src: "data/hera.json" },
+      { src: "data/fitri.json" },
+      { src: "data/wahyu.json" },
+      { src: "data/nurul.json" },
+      { src: "data/khalifah.json" },
+      { src: "data/zakia.json" },
+      { src: "data/hikmah.json" },
+      { src: "data/depri.json" },
+      { src: "data/rini.json" },
+      { src: "data/fitri-dwi.json" },
+      { src: "data/ririn.json" },
+      { src: "data/arlin.json" },
+      { src: "data/domi.json" }
+    ];
+
+    const chartsContainer = document.getElementById("chartsContainer");
+    chartsContainer.textContent = "Memuat data responden…";
+
+    const createLegendElement = (rings) => {
+      const legend = document.createElement("div");
+      legend.className = "legend";
+      rings.forEach((ring) => {
+        const item = document.createElement("div");
+        item.className = "legend-item";
+        const swatch = document.createElement("span");
+        swatch.className = "legend-swatch";
+        swatch.style.background = ring.color;
+        const label = document.createElement("span");
+        label.textContent = ring.label;
+        item.appendChild(swatch);
+        item.appendChild(label);
+        legend.appendChild(item);
+      });
+      return legend;
+    };
+
+    const createRadialChart = (canvas, rings, schedule) => {
+      const ctx = canvas.getContext("2d");
+      const dpr = window.devicePixelRatio || 1;
+      const logicalWidth = canvas.width;
+      const logicalHeight = canvas.height;
+      canvas.width = logicalWidth * dpr;
+      canvas.height = logicalHeight * dpr;
+      ctx.scale(dpr, dpr);
+
+      const centerX = logicalWidth / 2;
+      const centerY = logicalHeight / 2;
+      const chartPadding = 115;
+      const baseRadius = 130;
+      const startAngle = -Math.PI / 2;
+      const textStyles = {
+        activity: "12px 'Poppins', sans-serif",
+        time: "12px 'Poppins', sans-serif"
+      };
+
+      const sliceAngle = (Math.PI * 2) / schedule.length;
+      const ringThickness =
+        (Math.min(centerX, centerY) - chartPadding - baseRadius) / rings.length;
+      const outerRadius = baseRadius + ringThickness * rings.length;
+      const labelOffset = Math.max(20, chartPadding - 70);
+
+      const wrapText = (text, font, maxWidth) => {
+        ctx.save();
+        ctx.font = font;
+        const segments = text.split(/,\s*/);
+        const lines = [];
+        const wrapSegment = (segment) => {
+          const cleaned = segment.trim();
+          if (!cleaned) return;
+          const words = cleaned.split(/\s+/);
+          let currentLine = "";
+          words.forEach((word) => {
+            const testLine = currentLine ? `${currentLine} ${word}` : word;
+            if (ctx.measureText(testLine).width <= maxWidth || !currentLine) {
+              currentLine = testLine;
+            } else {
+              lines.push(currentLine);
+              currentLine = word;
+            }
+          });
+          if (currentLine) {
+            lines.push(currentLine);
+          }
+        };
+        segments.forEach((segment) => wrapSegment(segment));
+        ctx.restore();
+        return lines;
+      };
+
+      const buildSegments = (key) => {
+        const segments = [];
+        let current = schedule[0][key];
+        let span = 1;
+        for (let i = 1; i < schedule.length; i++) {
+          if (schedule[i][key] === current) {
+            span++;
+          } else {
+            segments.push({ label: current, span });
+            current = schedule[i][key];
+            span = 1;
+          }
+        }
+        segments.push({ label: current, span });
+        return segments;
+      };
+
+      const drawSlice = (innerRadius, angleStart, angleEnd, color) => {
+        ctx.beginPath();
+        ctx.arc(centerX, centerY, innerRadius + ringThickness, angleStart, angleEnd);
+        ctx.arc(centerX, centerY, innerRadius, angleEnd, angleStart, true);
+        ctx.closePath();
+        ctx.fillStyle = color;
+        ctx.fill();
+        ctx.strokeStyle = "rgba(255,255,255,0.9)";
+        ctx.lineWidth = 1;
+        ctx.stroke();
+      };
+
+      const drawMultiLineText = (text, angle, radius, font, color, maxWidth) => {
+        const lines = wrapText(text, font, maxWidth);
+        ctx.save();
+        ctx.translate(
+          centerX + radius * Math.cos(angle),
+          centerY + radius * Math.sin(angle)
+        );
+        ctx.fillStyle = color;
+        ctx.font = font;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        const lineHeight = 16;
+        const totalHeight = (lines.length - 1) * lineHeight;
+        lines.forEach((line, index) => {
+          ctx.fillText(line, 0, index * lineHeight - totalHeight / 2);
+        });
+        ctx.restore();
+      };
+
+      const drawGuides = () => {
+        ctx.save();
+        ctx.strokeStyle = "#d8deeb";
+        ctx.lineWidth = 1;
+        ctx.translate(centerX, centerY);
+        for (let i = 0; i < schedule.length; i++) {
+          const angle = startAngle + i * sliceAngle;
+          ctx.beginPath();
+          ctx.moveTo(0, 0);
+          ctx.lineTo(
+            (outerRadius + labelOffset / 2) * Math.cos(angle),
+            (outerRadius + labelOffset / 2) * Math.sin(angle)
+          );
+          ctx.stroke();
+        }
+        ctx.setLineDash([6, 6]);
+        for (let i = 1; i <= rings.length; i++) {
+          ctx.beginPath();
+          ctx.arc(0, 0, baseRadius + i * ringThickness, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+        ctx.restore();
+      };
+
+      const drawTimeLabels = () => {
+        schedule.forEach((slot, index) => {
+          const angle = startAngle + index * sliceAngle + sliceAngle / 2;
+          const radius = outerRadius + labelOffset;
+          ctx.save();
+          ctx.translate(
+            centerX + radius * Math.cos(angle),
+            centerY + radius * Math.sin(angle)
+          );
+          ctx.rotate(angle + Math.PI / 2);
+          ctx.fillStyle = "#2c314d";
+          ctx.font = "12px 'Poppins', sans-serif";
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText(slot.time, 0, 0);
+          ctx.restore();
+        });
+     };
+
+      const drawChart = () => {
+        ctx.clearRect(0, 0, logicalWidth, logicalHeight);
+        ctx.save();
+        ctx.fillStyle = "#ffffff";
+        ctx.fillRect(0, 0, logicalWidth, logicalHeight);
+        ctx.restore();
+        drawGuides();
+        rings.forEach((ring, ringIndex) => {
+          const segments = buildSegments(ring.key);
+          let angleCursor = startAngle;
+          const radius = baseRadius + ringIndex * ringThickness;
+          segments.forEach((segment) => {
+            const angleSpan = segment.span * sliceAngle;
+            const angleEnd = angleCursor + angleSpan;
+            drawSlice(radius, angleCursor, angleEnd, ring.color);
+            drawMultiLineText(
+              segment.label,
+              angleCursor + angleSpan / 2,
+              radius + ringThickness / 2,
+              textStyles.activity,
+              "#2b2f45",
+              ringThickness - 20
+            );
+            angleCursor = angleEnd;
+          });
+        });
+        drawTimeLabels();
+        ctx.beginPath();
+        ctx.fillStyle = "#f7f9fc";
+        ctx.arc(centerX, centerY, baseRadius - 35, 0, Math.PI * 2);
+        ctx.fill();
+      };
+
+      const exportImage = (filename) => {
+        const legendBox = 20;
+        const legendGap = 28;
+        const legendFont = "14px 'Poppins', sans-serif";
+        const chartOffsetTop = 50;
+        const chartOffsetBottom = 50;
+        const legendHeight = 110;
+        const exportSize =
+          logicalWidth + chartOffsetTop + chartOffsetBottom + legendHeight;
+        const chartOffsetX = (exportSize - logicalWidth) / 2;
+
+        const exportCanvas = document.createElement("canvas");
+        exportCanvas.width = exportSize * dpr;
+        exportCanvas.height = exportSize * dpr;
+        const exportCtx = exportCanvas.getContext("2d");
+        exportCtx.scale(dpr, dpr);
+
+        exportCtx.fillStyle = "#ffffff";
+        exportCtx.fillRect(0, 0, exportSize, exportSize);
+        exportCtx.drawImage(
+          canvas,
+          chartOffsetX,
+          chartOffsetTop,
+          logicalWidth,
+          logicalHeight
+        );
+
+        exportCtx.save();
+        exportCtx.font = legendFont;
+        const itemWidths = rings.map(
+          (item) => legendBox + 8 + exportCtx.measureText(item.label).width
+        );
+        const totalLegendWidth =
+          itemWidths.reduce((sum, width) => sum + width, 0) +
+          legendGap * (rings.length - 1);
+        let cursorX = (exportSize - totalLegendWidth) / 2;
+        const legendY = chartOffsetTop + logicalHeight + legendHeight / 2;
+
+        exportCtx.textBaseline = "middle";
+        exportCtx.textAlign = "left";
+        rings.forEach((item, index) => {
+          exportCtx.fillStyle = item.color;
+          exportCtx.fillRect(
+            cursorX,
+            legendY - legendBox / 2,
+            legendBox,
+            legendBox
+          );
+          exportCtx.strokeStyle = "rgba(15, 23, 42, 0.15)";
+          exportCtx.strokeRect(
+            cursorX,
+            legendY - legendBox / 2,
+            legendBox,
+            legendBox
+          );
+          exportCtx.fillStyle = "#2c314d";
+          exportCtx.fillText(
+            item.label,
+            cursorX + legendBox + 8,
+            legendY
+          );
+          cursorX += itemWidths[index] + legendGap;
+        });
+        exportCtx.restore();
+
+        const link = document.createElement("a");
+        link.download = filename;
+        link.href = exportCanvas.toDataURL("image/png");
+        link.click();
+      };
+
+      drawChart();
+      return { exportImage };
+    };
+
+    const createChartCard = (dataset) => {
+      const card = document.createElement("section");
+      card.className = "card chart-card";
+
+      const title = document.createElement("h2");
+      title.textContent = dataset.displayName;
+
+      const desc = document.createElement("p");
+      desc.className = "description";
+      desc.textContent = dataset.description;
+
+      const canvas = document.createElement("canvas");
+      canvas.width = 1080;
+      canvas.height = 1080;
+      canvas.setAttribute(
+        "aria-label",
+        `Grafik aktivitas harian ${dataset.displayName}`
+      );
+
+      const actions = document.createElement("div");
+      actions.className = "actions";
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = "Export sebagai Gambar";
+      actions.appendChild(button);
+
+      const legend = createLegendElement(dataset.rings);
+
+      card.append(title, desc, canvas, actions, legend);
+      chartsContainer.appendChild(card);
+
+      const chart = createRadialChart(canvas, dataset.rings, dataset.schedule);
+      button.addEventListener("click", () => {
+        const filename = `aktivitas-${dataset.displayName
+          .replace(/\s+/g, "-")
+          .toLowerCase()}.png`;
+        chart.exportImage(filename);
+      });
+    };
+
+    const loadAllDatasets = async () => {
+      try {
+        const datasets = await Promise.all(
+          datasetSources.map(async ({ src }) => {
+            const response = await fetch(src);
+            if (!response.ok) {
+              throw new Error(`Gagal memuat ${src}`);
+            }
+            return response.json();
+          })
+        );
+
+        chartsContainer.innerHTML = "";
+        datasets.forEach((dataset) => createChartCard(dataset));
+      } catch (error) {
+        console.error(error);
+        chartsContainer.textContent =
+          "Gagal memuat dataset. Pastikan menjalankan halaman melalui server lokal.";
+      }
+    };
+
+    loadAllDatasets();
+  </script>
+
+</body>
+</html>

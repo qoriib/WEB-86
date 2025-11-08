@@ -1,0 +1,23 @@
+{
+  "displayName": "WAHYU WAHID",
+  "description": "Rutinitas Pak Bahtiar, Ibu Endang, dan Akmal dalam keluarga Wahyu Wahid.",
+  "rings": [
+    { "key": "anakAkmal", "color": "#b3d9ff", "label": "Anak Akmal" },
+    { "key": "pakBahtiar", "color": "#ffcccc", "label": "Pak Bahtiar" },
+    { "key": "ibuEndang", "color": "#fff5cc", "label": "Ibu Endang" }
+  ],
+  "schedule": [
+    { "time": "00.00-02.00", "pakBahtiar": "Tidur / Istirahat", "ibuEndang": "Tidur / Istirahat", "anakAkmal": "Tidur / Istirahat" },
+    { "time": "02.00-04.00", "pakBahtiar": "Tidur / Istirahat", "ibuEndang": "Tidur / Istirahat", "anakAkmal": "Tidur / Istirahat" },
+    { "time": "04.00-06.00", "pakBahtiar": "Sholat", "ibuEndang": "Sholat", "anakAkmal": "Tidur / Istirahat" },
+    { "time": "06.00-08.00", "pakBahtiar": "Kerja jaring", "ibuEndang": "Masak / mencuci", "anakAkmal": "Mandi, sekolah" },
+    { "time": "08.00-10.00", "pakBahtiar": "Kerja / melaut", "ibuEndang": "Beres-beres rumah", "anakAkmal": "Belajar" },
+    { "time": "10.00-12.00", "pakBahtiar": "Kerja / melaut", "ibuEndang": "Makan", "anakAkmal": "Belajar, pulang sekolah" },
+    { "time": "12.00-14.00", "pakBahtiar": "Makan, istirahat", "ibuEndang": "Sholat / istirahat", "anakAkmal": "Makan / bermain" },
+    { "time": "14.00-16.00", "pakBahtiar": "Kerja / melaut", "ibuEndang": "Jaga warung", "anakAkmal": "Bermain" },
+    { "time": "16.00-18.00", "pakBahtiar": "Pasang lampu kapal", "ibuEndang": "Jaga warung", "anakAkmal": "Bermain" },
+    { "time": "18.00-20.00", "pakBahtiar": "Kerja / melaut", "ibuEndang": "Sholat / makan", "anakAkmal": "Mandi / sholat / makan" },
+    { "time": "20.00-22.00", "pakBahtiar": "Istirahat, makan", "ibuEndang": "Berkumpul dengan keluarga", "anakAkmal": "Nonton, berkumpul" },
+    { "time": "22.00-24.00", "pakBahtiar": "Kerja melaut", "ibuEndang": "Istirahat", "anakAkmal": "Tidur / Istirahat" }
+  ]
+}

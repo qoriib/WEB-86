@@ -1,0 +1,23 @@
+{
+  "displayName": "DOMI",
+  "description": "Aktivitas harian keluarga Domi (Ayah, Ibu, dan Anak).",
+  "rings": [
+    { "key": "anak", "color": "#b3d9ff", "label": "Anak" },
+    { "key": "ayah", "color": "#ffcccc", "label": "Ayah" },
+    { "key": "ibu", "color": "#fff5cc", "label": "Ibu" }
+  ],
+  "schedule": [
+    { "time": "00.00-02.00", "ayah": "Tidur / istirahat", "ibu": "Siapkan sarapan & bekal", "anak": "Tidur / istirahat" },
+    { "time": "02.00-04.00", "ayah": "Tidur / istirahat", "ibu": "Tidur / istirahat", "anak": "Tidur / istirahat" },
+    { "time": "04.00-06.00", "ayah": "Sholat, persiapan melaut, sarapan", "ibu": "Sholat", "anak": "Sholat" },
+    { "time": "06.00-08.00", "ayah": "Melaut", "ibu": "Memasak, sarapan, antar anak sekolah", "anak": "Sarapan, berangkat sekolah" },
+    { "time": "08.00-10.00", "ayah": "Melaut, persiapan pulang", "ibu": "Belanja ke pasar, ngobrol", "anak": "Sekolah" },
+    { "time": "10.00-12.00", "ayah": "Menjual ikan, bersihkan kapal", "ibu": "Membersihkan rumah, jemput anak", "anak": "Pulang sekolah, istirahat" },
+    { "time": "12.00-14.00", "ayah": "Makan siang, sholat, istirahat", "ibu": "Makan siang, sholat, istirahat", "anak": "Makan siang, sholat, istirahat" },
+    { "time": "14.00-16.00", "ayah": "Kerja jaring", "ibu": "Nonton TV", "anak": "Tidur siang" },
+    { "time": "16.00-18.00", "ayah": "Sholat, kumpul santai", "ibu": "Memasak, sholat", "anak": "Bermain bersama teman" },
+    { "time": "18.00-20.00", "ayah": "Makan malam, bantu anak belajar", "ibu": "Makan malam, nonton TV", "anak": "Makan malam, tugas sekolah" },
+    { "time": "20.00-22.00", "ayah": "Santai dengan keluarga, nonton TV", "ibu": "Santai dengan keluarga, nonton TV", "anak": "Tidur / istirahat" },
+    { "time": "22.00-24.00", "ayah": "Tidur / istirahat", "ibu": "Tidur / istirahat", "anak": "Tidur / istirahat" }
+  ]
+}
